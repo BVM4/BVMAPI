@@ -43,8 +43,8 @@ def load_tokens(region):
 
 def encrypt_message(plaintext):
     try:
-        key = b'Yg&tc%DEuh6%Zc^8'
-        iv = b'6oyZDr22E3ychjM%'
+        key = b'4>!?DMF*4U+:T$.4'
+        iv = b'tru1*eN!tIC.b}j~'
         cipher = AES.new(key, AES.MODE_CBC, iv)
         padded_message = pad(plaintext, AES.block_size)
         encrypted_message = cipher.encrypt(padded_message)
